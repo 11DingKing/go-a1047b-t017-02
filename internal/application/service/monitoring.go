@@ -45,7 +45,7 @@ func (s *MonitoringService) RecordReading(ctx context.Context, batchID string, t
 		return saveErr
 	}
 	if err != nil {
-		return fmt.Errorf("record reading on batch %s: %v", batchID, err)
+		return fmt.Errorf("record reading on batch %s: %w", batchID, err)
 	}
 	return nil
 }
